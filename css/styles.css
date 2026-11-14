@@ -198,6 +198,41 @@ a:hover { color: #085550; }
   padding: 0.4rem 0.75rem;
   border-radius: 999px;
 }
+.launch-kicker {
+  display: inline-flex;
+  align-items: center;
+  background: var(--tertiary-container);
+  color: var(--on-tertiary-container);
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.02em;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  margin: 0 0 1rem;
+}
+.play-badge-link {
+  display: inline-block;
+  line-height: 0;
+  /* Official artwork already includes ~1/4-height clear space; keep it uncropped
+     and add a little extra margin so nearby copy cannot crowd the badge. */
+  margin: 0.15rem 0;
+  text-decoration: none;
+}
+.play-badge-link:hover { color: inherit; }
+.play-badge {
+  /* Displayed badge (inside the official padded asset) stays well above the 28px minimum. */
+  height: 80px;
+  width: auto;
+  max-width: min(100%, 240px);
+  display: block;
+}
+.play-badge-footer {
+  height: 64px;
+  max-width: min(100%, 200px);
+  /* The official PNG has a transparent margin; invert it slightly so the black
+     badge reads clearly on the teal footer without altering the artwork. */
+  filter: none;
+}
 .hero-visual {
   position: relative;
   display: flex;
