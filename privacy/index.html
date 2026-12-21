@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy policy — Go Farva</title>
-  <meta name="description" content="Privacy policy for Go Farva, the offline Android run tracker by Fez Commerce.">
+  <meta name="description" content="Privacy policy for Go Farva, the offline Android and Wear OS run tracker by Fez Commerce.">
   <meta name="theme-color" content="#0B6B66">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="canonical" href="https://gofarva.run/privacy/">
@@ -39,15 +39,17 @@
     <div class="wrap">
       <article class="prose">
 
-        <p><strong>Last updated:</strong> 17 October 2026<br>
+        <p><strong>Last updated:</strong> 21 December 2026<br>
         <strong>Contact:</strong> <a href="mailto:support@gofarva.run">support@gofarva.run</a></p>
 
-        <p>Go Farva is a running app for Android. It is made by Robert Ferry, trading as Fez Commerce, a one-person business in Sunderland, UK, and published on Google Play under the developer name Go Farva. Robert Ferry (trading as Fez Commerce) is the data controller. This policy explains what the app does with your data.</p>
+        <p>Go Farva is a running app for Android phones, with a companion app for Wear OS watches. It is made by Robert Ferry, trading as Fez Commerce, a one-person business in Sunderland, UK, and published on Google Play under the developer name Go Farva. Robert Ferry (trading as Fez Commerce) is the data controller. This policy explains what the phone app and the watch app do with your data.</p>
 
         <h2>Short version</h2>
         <ul>
           <li>There is <strong>no account</strong> and <strong>no ads</strong>.</li>
-          <li>Your runs stay <strong>on your phone</strong>. We do not run a server that stores them.</li>
+          <li>Your runs and settings stay <strong>on your phone and your Wear OS watch</strong>. We do not run a server that stores them.</li>
+          <li>Runs recorded on the watch transfer <strong>directly to the paired Android phone</strong> over Wear OS / Bluetooth. They do not go through Go Farva servers.</li>
+          <li>We do <strong>not</strong> use analytics or tracking.</li>
           <li>Location is used <strong>only while you are recording a run</strong>.</li>
           <li>Map tiles (when online) are fetched from OpenFreeMap; those requests show your IP address and the map area you are looking at.</li>
           <li>Purchases go through <strong>Google Play</strong>.</li>
@@ -55,14 +57,17 @@
           <li>Contact us at the email above.</li>
         </ul>
 
-        <h2>What stays on your phone</h2>
-        <p>When you record a run, Go Farva stores on the device: GPS points, times, distance, pace, splits, and (if you use Pro) personal bests, totals and plans. Settings and Pro unlock status are also stored locally.</p>
-        <p><strong>Treadmill mode</strong> uses the phone’s step counter (the “Physical activity” permission); steps are processed and stored on the device only.</p>
+        <h2>What stays on your devices</h2>
+        <p>When you record a run on the phone or on the Wear OS watch, Go Farva stores on that device: GPS points, times, distance, pace, splits, and (if you use Pro on the phone) personal bests, totals and plans. If the watch provides heart-rate readings, those stay with the run on the watch and, after transfer, on the phone. Settings are stored locally on the phone and on the watch. Pro unlock status is stored on the phone.</p>
+        <p><strong>Treadmill mode</strong> on the phone uses the phone’s step counter (the “Physical activity” permission); steps are processed and stored on the device only. A treadmill run recorded on the watch stays on the watch until it transfers to the phone.</p>
         <p><strong>Imported GPX, FIT or TCX files</strong> are read locally on the phone; nothing is uploaded.</p>
-        <p><strong>Deleting a run</strong> in the app removes it. <strong>Uninstalling</strong> the app removes the remaining data. There is no account to delete with us.</p>
+        <p><strong>Deleting a run</strong> in the app removes it from that device. <strong>Uninstalling</strong> the app removes the remaining data on that device. There is no account to delete with us.</p>
+
+        <h2>Watch to phone</h2>
+        <p>Runs recorded on the Wear OS watch transfer directly to the paired Android phone over Wear OS / Bluetooth. This stays between your watch and your phone. There are <strong>no Go Farva servers</strong>, <strong>no accounts</strong>, and <strong>no analytics or tracking</strong> involved in that transfer.</p>
 
         <h2>Location</h2>
-        <p>Precise location is used <strong>only while a run is recording</strong>, in a foreground service that <strong>you</strong> start by tapping Start. We do <strong>not</strong> use background location. Location is stored on the device as part of the run. It leaves the phone only if <strong>you</strong> export or share a run (for example a GPX file), or if you turn on Health Connect (see below).</p>
+        <p>Precise location is used <strong>only while a run is recording</strong>, after <strong>you</strong> start it. On the phone this is a foreground service that you start by tapping Start. We do <strong>not</strong> use background location. Location is stored on the device as part of the run. It leaves your phone or watch only if <strong>you</strong> export or share a run (for example a GPX or FIT file), if you turn on Health Connect (see below), or when a watch run transfers to the paired phone.</p>
 
         <h2>Maps (OpenFreeMap / OpenStreetMap)</h2>
         <p>When a map is on screen and you are online, the app requests map tiles, fonts and style files from <strong>OpenFreeMap</strong> (tiles.openfreemap.org; operated by Hyperknot Software Kft., Hungary; may be served via Cloudflare). Those requests reveal:</p>
@@ -74,33 +79,19 @@
 
         <h2>Sharing you choose</h2>
         <ul>
-          <li><strong>GPX export / share:</strong> you choose who receives the file (for example email, Files, or uploading at strava.com yourself). We never upload to Strava or Garmin for you.</li>
+          <li><strong>GPX or FIT export / share:</strong> you choose who receives the file (for example email, Files, or uploading at strava.com yourself). We never upload to Strava or Garmin for you.</li>
           <li><strong>Strava ZIP import (Pro):</strong> you pick a Strava “download your data” ZIP on the phone. It is read in place; nothing is copied to our servers and no Strava API is used.</li>
           <li><strong>Health Connect (optional):</strong> if you turn it on in Settings, finished runs you record can be written to Health Connect on this phone. See the Health Connect section below (or <a href="/privacy/health-connect/">Health Connect privacy</a>).</li>
         </ul>
 
         <h2>Purchases</h2>
-        <p>Pro is a one-time unlock through <strong>Google Play Billing</strong>. Google handles the payment. The app only checks and stores whether Pro is unlocked on this device. We never see your card details.</p>
-
-        <h2>Launch email list (gofarva.run)</h2>
-        <p>This is separate from the app. If you sign up on the gofarva.run homepage to hear when Go Farva launches, Robert Ferry, trading as Fez Commerce (sole trader, Sunderland, UK), is the data controller for that sign-up.</p>
-        <ul>
-          <li><strong>What we keep:</strong> your email address, when you signed up and last updated it, a record that you agreed (and which version of the consent wording you saw), and that you signed up on the gofarva.run homepage.</li>
-          <li><strong>Spam protection:</strong> to limit repeated sign-ups we keep a salted, one-way hash of your IP address, grouped by hour. We never store your raw IP address, and these hashes are kept for up to 24 hours.</li>
-          <li><strong>Why:</strong> only to email you when Go Farva launches. Nothing else, no newsletters.</li>
-          <li><strong>Lawful basis:</strong> your consent (UK GDPR Article 6(1)(a)). You can withdraw it at any time.</li>
-          <li><strong>Where it’s stored:</strong> in a Cloudflare database (Cloudflare D1). Cloudflare acts as our processor and may process data outside the UK under its standard data protection terms.</li>
-          <li><strong>Sharing:</strong> we don’t sell your email or share it with anyone else.</li>
-          <li><strong>How long:</strong> until you unsubscribe or ask us to delete it, and in any case we delete the list within 3 months after the launch email goes out.</li>
-          <li><strong>Unsubscribe or delete:</strong> reply to the email or email <a href="mailto:support@gofarva.run">support@gofarva.run</a>, and we’ll remove you promptly.</li>
-          <li><strong>Your rights:</strong> you can ask to see, correct or delete your data, or object. If you’re unhappy with how we’ve handled it, you can complain to the <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner’s Office</a>.</li>
-        </ul>
+        <p>Pro is a one-time unlock through <strong>Google Play Billing</strong>. There is no subscription. Google handles the payment. The app only checks and stores whether Pro is unlocked on this phone. We never see your card details. Recording on the phone and on the watch is free.</p>
 
         <h2>Backups</h2>
-        <p>Runs are <strong>not</strong> included in Google’s cloud backup for the app (so a large history cannot break the backup quota, and “runs stay on this phone” stays true). When you set up a <strong>new phone</strong> and use Android’s device-to-device transfer, your runs <strong>may</strong> copy across. Pro unlock comes back from Google Play on the new phone. Your own GPX / “export all” is the backup we recommend.</p>
+        <p>Runs are <strong>not</strong> included in Google’s cloud backup for the app (so a large history cannot break the backup quota, and “runs stay on your devices” stays true). When you set up a <strong>new phone</strong> and use Android’s device-to-device transfer, your runs <strong>may</strong> copy across. Pro unlock comes back from Google Play on the new phone. Your own GPX, FIT or “export all” is the backup we recommend.</p>
 
         <h2>Crash reports</h2>
-        <p>We do not use a third-party analytics or crash SDK. Google Play may show us crash and ANR reports in Play Console as part of distributing the app.</p>
+        <p>We do not use a third-party analytics or crash SDK, and we do not track you. Google Play may show us crash and ANR reports in Play Console as part of distributing the phone app and the watch app.</p>
 
         <h2>Text-to-speech</h2>
         <p>Audio cues use the phone’s own text-to-speech engine.</p>
@@ -126,7 +117,7 @@
           <li>Data stays on the device inside Health Connect. Other apps only see it if <strong>you</strong> grant them access in Health Connect.</li>
           <li>Turn the setting off anytime. You can also remove access in the Health Connect app. Past writes already in Health Connect are managed there.</li>
         </ul>
-        <p>This does <strong>not</strong> send runs to Strava or Garmin. To get a run into Strava or Garmin, export a GPX and upload it yourself.</p>
+        <p>This does <strong>not</strong> send runs to Strava or Garmin. To get a run into Strava or Garmin, export a GPX or FIT file and upload it yourself.</p>
 
       </article>
     </div>
