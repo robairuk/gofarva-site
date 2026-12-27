@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Strava alternative for Android and Wear OS — Go Farva</title>
+  <meta name="description" content="Go Farva is an offline-first Strava alternative for Android and Wear OS. Record GPS and treadmill runs with no account. Pro is £4.99 once, with no subscription.">
+  <meta name="theme-color" content="#0B6B66">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://gofarva.run/strava-alternative/">
+  <meta property="og:title" content="Strava alternative for Android and Wear OS — Go Farva">
+  <meta property="og:description" content="Offline-first run tracking on Android and Wear OS. No account, no ads, no subscription. Manual GPX export and Strava data-export ZIP import.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gofarva.run/strava-alternative/">
+  <meta property="og:image" content="https://gofarva.run/assets/brand/og-logo.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Go Farva logo">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://gofarva.run/assets/brand/og-logo.png">
+  <meta name="twitter:image:alt" content="Go Farva logo">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is Go Farva a Strava alternative?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Go Farva is a simpler, offline-first run tracker for Android phones and Wear OS watches. It records GPS and treadmill runs without an account. It can also sit alongside Strava if you move files yourself: export a GPX from Go Farva, or import a Strava data-export ZIP with Pro. It is not a Strava clone and it does not use the Strava API."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Go Farva sync with Strava automatically?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Go Farva does not connect to Strava, does not use the Strava API, and does not upload or download runs automatically. To take a run out, export a GPX or FIT file and upload it yourself. To bring past Strava runs in, request your archive on Strava’s website and import that ZIP in Go Farva Pro."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I import my Strava history?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, with Pro. On Strava’s website go to Settings, then My Account, then Download or Delete Your Account, then Request your archive. When Strava emails the ZIP, import that file in Go Farva. The app reads it on your phone and keeps those past runs offline. Importing a single GPX, FIT or TCX file is free."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is there a subscription?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Recording on your phone and on your Wear OS watch is free. Pro is an optional one-time £4.99 unlock through Google Play. There is no subscription, no sign-up and no ads."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it work on Wear OS?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The watch app is free and installs from the same Google Play listing as the phone app. You can record GPS and treadmill runs on a Wear OS 3 or later watch, including heart rate when the watch provides it. Finished runs transfer to the phone over the watch connection. Pro features stay on the phone. The watch uses kilometres."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need an account?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. There is no sign-up and no login. Runs stay on your phone and watch. Go Farva does not run a server that stores your runs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does the £4.99 Pro unlock add?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Pro is a one-off unlock on the phone. It adds an audio pace coach, an interval builder, beginner run/walk and adaptive plans, personal bests, route planning in the UK and Ireland, live route following, and import of a Strava data-export ZIP. Recording stays free without Pro."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I get a Go Farva run into Strava?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Export a GPX or FIT file from Go Farva, then upload that file yourself. Go Farva never uploads to Strava for you."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap inner">
+      <a class="logo" href="/" aria-label="Go Farva home">
+        <img class="logo-full" src="/assets/brand/gofarva-horizontal-colour.svg" alt="Go Farva" width="168" height="36">
+        <img class="logo-mark" src="/assets/brand/gofarva-mark-colour.svg" alt="" width="36" height="36">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" class="nav" aria-label="Primary">
+        <a href="https://play.google.com/store/apps/details?id=uk.co.fezcommerce.gofarva" target="_blank" rel="noopener noreferrer">Get the app</a>
+        <a href="/">Home</a>
+        <a href="/free-running-app/">Free running app</a>
+        <a href="/support/">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="landing-hero">
+      <div class="wrap landing-hero-grid">
+        <div>
+          <p class="launch-kicker">Out now on Google Play</p>
+          <h1>A simpler Strava alternative for Android and Wear OS</h1>
+          <p class="lede">Go Farva is an offline-first run tracker. Record GPS and treadmill runs on your phone or watch with no account, no ads and no subscription.</p>
+          <div class="cta-row">
+            <a class="play-badge-link" href="https://play.google.com/store/apps/details?id=uk.co.fezcommerce.gofarva" target="_blank" rel="noopener noreferrer">
+              <img class="play-badge" src="/assets/badges/google-play-badge.png" alt="Get it on Google Play" width="646" height="250">
+            </a>
+          </div>
+          <p class="hero-note">The same Google Play listing installs the app on your Wear OS watch.</p>
+        </div>
+        <div class="landing-visual">
+          <div class="phone">
+            <img src="/assets/screens/live-run.png" alt="Go Farva live run screen showing time, distance and pace" width="390" height="866">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2 class="section-title">How Go Farva works as an alternative</h2>
+        <p class="section-sub">Built for runners who want clean tracking, including people looking for a running app without a subscription.</p>
+        <div class="features landing-features">
+          <article class="feature">
+            <h3>Offline-first recording</h3>
+            <p>GPS run recording works without a signal. Treadmill mode covers indoor runs on the phone and on the watch.</p>
+          </article>
+          <article class="feature">
+            <h3>No account</h3>
+            <p>No sign-up, no login and no ads. Runs stay on your phone and watch, not on a Go Farva server.</p>
+          </article>
+          <article class="feature">
+            <h3>Free core tracking</h3>
+            <p>Recording on the phone and on a Wear OS watch is free. That includes GPS, treadmill mode and the finished-run map.</p>
+          </article>
+          <article class="feature">
+            <h3>£4.99 once</h3>
+            <p>Optional Pro is a one-time unlock. There is no monthly or yearly subscription.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="wrap">
+        <h2 class="section-title">Use it on its own, or beside Strava</h2>
+        <p class="section-sub">Go Farva does not replace Strava’s social feed. It is a local tracker, with manual file export and import if you still use other apps.</p>
+        <div class="compare-grid">
+          <article class="compare-card">
+            <h3>As a simpler alternative</h3>
+            <ul class="check-list">
+              <li>Record outdoor GPS runs and indoor treadmill runs.</li>
+              <li>See the route map, splits and history on your phone.</li>
+              <li>Export a GPX or FIT file when you want a copy of a run.</li>
+              <li>Keep tracking without creating an account.</li>
+            </ul>
+          </article>
+          <article class="compare-card">
+            <h3>As a companion, by file only</h3>
+            <ul class="check-list">
+              <li>Export a GPX from Go Farva and upload it yourself.</li>
+              <li>Import a single GPX, FIT or TCX file for free.</li>
+              <li>With Pro, import the Strava data-export ZIP you request yourself.</li>
+              <li>There is no Strava API, no automatic sync and no automatic upload.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="archive">
+      <div class="wrap">
+        <div class="archive-panel">
+          <h2 class="section-title">Bring past runs in with a manual export</h2>
+          <p class="section-sub">If you already have a Strava history, Pro can read the bulk data-export ZIP you request from Strava’s website. Those past runs stay on your phone, offline.</p>
+          <ol class="steps">
+            <li>
+              <span class="step-num" aria-hidden="true">1</span>
+              <div>
+                <h3>Request your archive</h3>
+                <p>On Strava’s website: Settings &gt; My Account &gt; Download or Delete Your Account &gt; Request your archive.</p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num" aria-hidden="true">2</span>
+              <div>
+                <h3>Import the ZIP in Go Farva</h3>
+                <p>Choose that file in the app. Pro reads it on your phone. The runs stay in Go Farva.</p>
+              </div>
+            </li>
+          </ol>
+          <p class="archive-limit">This is your own data-export file only. Go Farva does not connect to Strava, and it does not sync runs automatically.</p>
+          <p class="archive-export">To take a run out, export a GPX or FIT file and upload it yourself.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="watch-band">
+      <div class="wrap watch-grid">
+        <div>
+          <p class="watch-kicker">Wear OS</p>
+          <h2 class="section-title">Record from the watch, free</h2>
+          <p class="section-sub">The watch app installs from the same Google Play listing. Recording on Wear OS 3 and later is free.</p>
+          <ul class="check-list">
+            <li>GPS recording, heart rate when the watch provides it, and treadmill mode.</li>
+            <li>The watch uses kilometres.</li>
+            <li>Finished runs transfer to the phone app over the watch connection.</li>
+            <li>Pro stays on the phone: coaching, plans, personal bests and route tools.</li>
+          </ul>
+        </div>
+        <figure class="watch-figure">
+          <div class="watch-shots">
+            <figure class="watch-shot watch-shot-primary">
+              <div class="watch-bezel">
+                <img src="/assets/screens/watch-live-run.png" alt="Wear OS live run screen showing pace, time, distance and heart rate" width="1080" height="1080" loading="lazy">
+              </div>
+              <figcaption>Live stats on your wrist</figcaption>
+            </figure>
+            <figure class="watch-shot">
+              <div class="watch-bezel">
+                <img src="/assets/screens/watch-route.png" alt="Wear OS run summary showing the route trace" width="1080" height="1080" loading="lazy">
+              </div>
+              <figcaption>Route after the run</figcaption>
+            </figure>
+            <figure class="watch-shot">
+              <div class="watch-bezel">
+                <img src="/assets/screens/watch-splits.png" alt="Wear OS run summary showing kilometre splits" width="1080" height="1080" loading="lazy">
+              </div>
+              <figcaption>Splits on the watch</figcaption>
+            </figure>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <h2 class="section-title">What Pro adds, once</h2>
+        <p class="section-sub">Recording stays free. Pro is an optional one-time £4.99 unlock on the phone, with no subscription.</p>
+        <ul class="check-list landing-pro-list">
+          <li>Audio pace coach and interval builder</li>
+          <li>Beginner run/walk and adaptive plans</li>
+          <li>Personal bests for 1K, 5K, 10K and half marathon</li>
+          <li>Route planning in the UK and Ireland, plus live route following</li>
+          <li>Manual import of a Strava data-export ZIP</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="faq" class="alt">
+      <div class="wrap">
+        <h2 class="section-title">FAQ</h2>
+        <p class="section-sub">Straight answers if you are comparing trackers or thinking of switching.</p>
+        <div class="faq-grid">
+          <details class="faq-item" open>
+            <summary>Is Go Farva a Strava alternative?</summary>
+            <p>Go Farva is a simpler, offline-first run tracker for Android phones and Wear OS watches. It records GPS and treadmill runs without an account. It can also sit alongside Strava if you move files yourself: export a GPX from Go Farva, or import a Strava data-export ZIP with Pro. It is not a Strava clone and it does not use the Strava API.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Does Go Farva sync with Strava automatically?</summary>
+            <p>No. Go Farva does not connect to Strava, does not use the Strava API, and does not upload or download runs automatically. To take a run out, export a GPX or FIT file and upload it yourself. To bring past Strava runs in, request your archive on Strava’s website and import that ZIP in Go Farva Pro.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I import my Strava history?</summary>
+            <p>Yes, with Pro. On Strava’s website go to Settings, then My Account, then Download or Delete Your Account, then Request your archive. When Strava emails the ZIP, import that file in Go Farva. The app reads it on your phone and keeps those past runs offline. Importing a single GPX, FIT or TCX file is free.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is there a subscription?</summary>
+            <p>No. Recording on your phone and on your Wear OS watch is free. Pro is an optional one-time £4.99 unlock through Google Play. There is no subscription, no sign-up and no ads.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Does it work on Wear OS?</summary>
+            <p>Yes. The watch app is free and installs from the same Google Play listing as the phone app. You can record GPS and treadmill runs on a Wear OS 3 or later watch, including heart rate when the watch provides it. Finished runs transfer to the phone over the watch connection. Pro features stay on the phone. The watch uses kilometres.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do I need an account?</summary>
+            <p>No. There is no sign-up and no login. Runs stay on your phone and watch. Go Farva does not run a server that stores your runs.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What does the £4.99 Pro unlock add?</summary>
+            <p>Pro is a one-off unlock on the phone. It adds an audio pace coach, an interval builder, beginner run/walk and adaptive plans, personal bests, route planning in the UK and Ireland, live route following, and import of a Strava data-export ZIP. Recording stays free without Pro.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I get a Go Farva run into Strava?</summary>
+            <p>Export a GPX or FIT file from Go Farva, then upload that file yourself. Go Farva never uploads to Strava for you.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="landing-cta">
+      <div class="wrap">
+        <h2 class="section-title">Get Go Farva on Google Play</h2>
+        <p class="section-sub">Free to record on your phone and Wear OS watch. Pro is £4.99 once.</p>
+        <div class="cta-row">
+          <a class="play-badge-link" href="https://play.google.com/store/apps/details?id=uk.co.fezcommerce.gofarva" target="_blank" rel="noopener noreferrer">
+            <img class="play-badge" src="/assets/badges/google-play-badge.png" alt="Get it on Google Play" width="646" height="250">
+          </a>
+        </div>
+        <p class="trademark-note">Strava is a trademark of Strava, Inc. Go Farva is not affiliated with or endorsed by Strava.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <a class="footer-logo" href="/" aria-label="Go Farva home">
+          <img src="/assets/brand/gofarva-horizontal-white-yellow.svg" alt="Go Farva" width="150" height="32">
+        </a>
+        <a class="play-badge-link play-badge-link-footer" href="https://play.google.com/store/apps/details?id=uk.co.fezcommerce.gofarva" target="_blank" rel="noopener noreferrer">
+          <img class="play-badge play-badge-footer" src="/assets/badges/google-play-badge.png" alt="Get it on Google Play" width="646" height="250">
+        </a>
+        <nav class="footer-nav" aria-label="Footer">
+          <a href="/strava-alternative/">Strava alternative</a>
+          <a href="/free-running-app/">Free running app</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/support/">Support</a>
+          <a href="/privacy/health-connect/">Health Connect privacy</a>
+        </nav>
+      </div>
+      <div class="footer-meta">
+        <span>© 2026 Fez Commerce · Sunderland, UK</span>
+        <span>Map data © OpenStreetMap contributors · tiles OpenFreeMap when online</span>
+        <span>Google Play and the Google Play logo are trademarks of Google LLC.</span>
+        <span>Strava is a trademark of Strava, Inc. Go Farva is not affiliated with or endorsed by Strava.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="/js/site.js" defer></script>
+</body>
+</html>

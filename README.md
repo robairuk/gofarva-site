@@ -11,9 +11,13 @@ The Android app lives in a separate **private** repo (`robairuk/go-farva`). Do n
 | Path | Purpose |
 |------|---------|
 | `/` | Landing |
+| `/strava-alternative/` | Strava alternative overview |
+| `/free-running-app/` | Free running app overview |
 | `/privacy/` | Privacy policy (QA draft — pending founder review) |
 | `/support/` | Support / contact |
 | `/privacy/health-connect/` | Health Connect write-only note |
+| `/sitemap.xml` | Sitemap |
+| `/robots.txt` | Robots |
 
 ## Local preview
 
